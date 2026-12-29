@@ -1,16 +1,27 @@
-## Hi there 👋
+# 안녕하세요, 김성현입니다 👋 / はじめまして、キム・ソンヒョンです
 
-<!--
-**APRILggOvO/APRILggOvO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🇰🇷 한국 영진전문대학교 컴퓨터정보계열 일본IT학과 2학년입니다. 일본 IT 기업의 인프라 엔지니어를 목표로 공부하고 있습니다.
 
-Here are some ideas to get you started:
+🇯🇵 韓国の永進専門大学校（ヨンジンせんもんだいがっこう）コンピューター情報系列 日本IT学科の2年生です。日本のIT企業のインフラエンジニアを目指して勉強しています。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🙋 자기소개 / 自己紹介
+
+| | 한국어 | 일본어 |
+| :--- | :--- | :--- |
+| 이름 / 名前 | 김성현 | キム・ソンヒョン（Kim Sunghyun） |
+| 소속 / 所属 | 영진전문대학교 컴퓨터정보계열 일본IT학과 2학년 | 永進専門大学校 コンピューター情報系列 日本IT学科 2年 |
+| 관심 분야 / 興味のある分野 | 네트워크, AWS, CCNA | ネットワーク、AWS、CCNA |
+| 목표 / 目標 | 일본 IT 기업의 인프라 엔지니어 | 日本のIT企業でインフラエンジニアになること |
+
+## 📚 지금 공부하고 있는 것 / 現在学習中のこと
+
+* 인프라 · 데이터베이스(DB) / インフラ・データベース(DB)
+* AWS / AWS
+* 네트워크 · CCNA / ネットワーク・CCNA
+* Git · GitHub
+* 일본어 (JLPT N2 취득 / JLPT N1 준비 중) / 日本語 (JLPT N2取得 / JLPT N1の合格を目指しています)
+
+## 📫 연락처 / 連絡先
+
+* GitHub: https://github.com/APRILggOvO
+* Email: april0407@area310.gg.jp
